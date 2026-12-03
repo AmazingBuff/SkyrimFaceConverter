@@ -1,0 +1,234 @@
+{
+  "reference": {
+    "mesh": "../.cache/female-to-hph/femalehead-basis.obj",
+    "landmarks": {
+      "chin": 99,
+      "left_eye_inner": 117,
+      "left_eye_outer": 378,
+      "left_mouth": 292,
+      "left_nostril": 382,
+      "lower_lip_center": 138,
+      "nose_tip": 150,
+      "right_eye_inner": 568,
+      "right_eye_outer": 802,
+      "right_mouth": 723,
+      "right_nostril": 807,
+      "subnasale": 148,
+      "upper_lip_center": 166
+    },
+    "tri": [
+      "../.cache/female-to-hph/expr_femalehead.tri"
+    ]
+  },
+  "templates": {
+    "hph": {
+      "neutral": "../.cache/standard-heads/hph-1.4-female/femalehead.nif",
+      "shape": 1,
+      "landmarks": {
+        "nose_tip": 411,
+        "left_nostril": 1436,
+        "right_nostril": 3142,
+        "left_mouth": 826,
+        "right_mouth": 2556,
+        "chin": 268,
+        "left_eye_inner": 334,
+        "right_eye_inner": 3183,
+        "left_eye_outer": 1429,
+        "right_eye_outer": 3134,
+        "upper_lip_center": 1377,
+        "lower_lip_center": 387,
+        "subnasale": 404
+      },
+      "tri": [
+        "../.cache/standard-heads/hph-1.4-female/femalehead.tri",
+        "../.cache/standard-heads/hph-1.4-female/femaleheadchargen.tri",
+        "../.cache/standard-heads/hph-1.4-female/femaleheadraces.tri"
+      ],
+      "refinement": 0.78,
+      "pose_samples": 8,
+      "features": {
+        "eyelids": [
+          [
+            1.35,
+            8.44,
+            3.1,
+            8.37,
+            2.99
+          ],
+          [
+            1.65,
+            8.507,
+            3.246,
+            8.477,
+            2.989
+          ],
+          [
+            2.28,
+            8.65,
+            3.516,
+            8.566,
+            2.803
+          ],
+          [
+            2.91,
+            8.468,
+            3.498,
+            8.344,
+            2.928
+          ],
+          [
+            3.22,
+            8.05,
+            3.3,
+            8.0,
+            3.09
+          ]
+        ],
+        "lip_half_width": 1.64,
+        "uv_group": "skyrim-female"
+      }
+    },
+    "ube": {
+      "neutral": "../.cache/reference-loop/ube-u07/0base/meshes/!UBE/Head/FemaleHead_tangent.nif",
+      "shape": 5,
+      "landmarks": {
+        "nose_tip": 1601,
+        "left_nostril": 4165,
+        "right_nostril": 1210,
+        "left_mouth": 3575,
+        "right_mouth": 614,
+        "chin": 473,
+        "left_eye_inner": 3181,
+        "right_eye_inner": 206,
+        "left_eye_outer": 4300,
+        "right_eye_outer": 1348,
+        "upper_lip_center": 6191,
+        "lower_lip_center": 6229,
+        "subnasale": 1655
+      },
+      "tri": [
+        "../.cache/reference-loop/ube-u07/0base/meshes/!UBE/Head/FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/!UBE/Head/FemaleHeadCharGen.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/BROW_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/EAR_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/EXPR_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/EYES_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/FACE_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/LIP_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/Nose_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/John/PERS_FemaleHead.tri",
+        "../.cache/reference-loop/ube-u07/0base/meshes/actors/character/facegenmorphs/morphs/LRO/EXPR2/FemaleHead.tri"
+      ],
+      "refinement": 0.45,
+      "pose_samples": 8,
+      "features": {
+        "eyelids": [
+          [
+            1.44,
+            8.6,
+            3.08,
+            8.55,
+            2.82
+          ],
+          [
+            1.74,
+            8.636,
+            3.226,
+            8.585,
+            2.782
+          ],
+          [
+            2.4,
+            8.766,
+            3.389,
+            8.69,
+            2.702
+          ],
+          [
+            3.09,
+            8.47,
+            3.194,
+            8.4,
+            2.881
+          ],
+          [
+            3.32,
+            8.29,
+            3.17,
+            8.26,
+            2.96
+          ]
+        ],
+        "lip_half_width": 1.54
+      }
+    },
+    "vanilla": {
+      "neutral": "../.cache/reference-loop/vanilla-cpa/data/meshes/CustomPlayerAssets/female/femalehead.nif",
+      "shape": 3,
+      "landmarks": {
+        "chin": 99,
+        "left_eye_inner": 117,
+        "left_eye_outer": 378,
+        "left_mouth": 292,
+        "left_nostril": 382,
+        "lower_lip_center": 138,
+        "nose_tip": 150,
+        "right_eye_inner": 568,
+        "right_eye_outer": 802,
+        "right_mouth": 723,
+        "right_nostril": 807,
+        "subnasale": 148,
+        "upper_lip_center": 166
+      },
+      "same_frame": true,
+      "tri": [
+        "../.cache/reference-loop/vanilla-cpa/data/meshes/CustomPlayerAssets/female/femalehead.tri",
+        "../.cache/reference-loop/vanilla-cpa/data/meshes/CustomPlayerAssets/female/femaleheadchargen.tri",
+        "../.cache/reference-loop/vanilla-cpa/data/meshes/CustomPlayerAssets/female/femaleheadraces.tri"
+      ],
+      "refinement": 0.75,
+      "pose_samples": 8,
+      "features": {
+        "eyelids": [
+          [
+            1.42,
+            8.42,
+            3.19,
+            8.38,
+            3.05
+          ],
+          [
+            1.72,
+            8.465,
+            3.333,
+            8.44,
+            3.031
+          ],
+          [
+            2.38,
+            8.599,
+            3.587,
+            8.517,
+            2.843
+          ],
+          [
+            3.03,
+            8.344,
+            3.536,
+            8.224,
+            3.014
+          ],
+          [
+            3.39,
+            7.96,
+            3.32,
+            7.97,
+            3.04
+          ]
+        ],
+        "lip_half_width": 1.67,
+        "uv_group": "skyrim-female"
+      }
+    }
+  }
+}
